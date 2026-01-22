@@ -50,10 +50,11 @@ dialogue_summarizer/
 
 ```bash
 git clone https://github.com/rishuu300/Dialogue-Summarizer.git
+cd dialogue-summarizer
+
 uv init
 uv venv
 .venv\Scripts\activate
-cd dialogue-summarizer
 uv add -r requirements.txt
 ```
 
