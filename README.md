@@ -46,17 +46,13 @@ dialogue_summarizer/
 └── README.md
 ```
 
-### ⚙️ Setup Virtual Environment
-```bash
-uv init
-uv venv
-.venv\Scripts\activate
-```
-
 ### ⚙️ Setup
 
 ```bash
 git clone https://github.com/rishuu300/Dialogue-Summarizer.git
+uv init
+uv venv
+.venv\Scripts\activate
 cd dialogue-summarizer
 uv add -r requirements.txt
 ```
