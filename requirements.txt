@@ -1,0 +1,11 @@
+tensorflow 
+transformers 
+datasets 
+evaluate 
+rouge-score 
+fastapi 
+sentence-transformers 
+streamlit
+keras
+tf_keras
+hf_xet
